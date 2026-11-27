@@ -10,7 +10,7 @@ public class GameBehaviour : MonoBehaviour
 
 
     private int _itemsCollected = 0;
-    private int _playerHP = 10;
+    private int _playerHP = 50;
     private string _ItemBasedText;
     private string _HealthBaseText;
     public int MaxItems = 4;

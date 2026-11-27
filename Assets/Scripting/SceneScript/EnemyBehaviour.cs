@@ -11,6 +11,7 @@ public class EnemyBehavior : MonoBehaviour
     public Transform Player;
 
     public GameObject EnemyPrefab;
+    public GameObject Coin;
 
     public Transform PatrolRoute;
     public List<Transform> Locations;
@@ -36,7 +37,13 @@ public class EnemyBehavior : MonoBehaviour
                 Instantiate(EnemyPrefab, transform.position * 0, transform.rotation);
 
                 Destroy(this.gameObject);
-                Debug.Log("Enemy down.");
+                //Debug.Log("Enemy down.");
+            }
+
+            if (_lives == 0)
+            {
+                Instantiate(Coin, transform.position, transform.rotation);
+
             }
         }
     }
@@ -44,7 +51,7 @@ public class EnemyBehavior : MonoBehaviour
     {
         _agent = GetComponent<NavMeshAgent>();
 
-        _gameManager = GameObject.Find("GameManager").GetComponent<GameBehaviour>();
+        _gameManager = GameObject.Find("gameManager").GetComponent<GameBehaviour>();
         Player = GameObject.Find("Player").transform;
 
 ;       InitializePatrolRoute();
@@ -73,7 +80,7 @@ public class EnemyBehavior : MonoBehaviour
         if (other.name == "Player")
         {
             _playerDetected = true;
-            Debug.Log("Enemy detected!");
+            //Debug.Log("Enemy detected!");
         }
     }
 
@@ -83,7 +90,7 @@ public class EnemyBehavior : MonoBehaviour
         {
             _playerDetected = false;
             MoveToNextPatrolLocation();
-            Debug.Log("Player out of range, resume patrol");
+            //Debug.Log("Player out of range, resume patrol");
         }
 
     }
@@ -99,7 +106,7 @@ public class EnemyBehavior : MonoBehaviour
         if (collision.gameObject.name == "Player")
         {
             _gameManager.Health -= 1;
-            Debug.LogFormat("Health Remaining {0}", _gameManager.Health);
+            //Debug.LogFormat("Health Remaining {0}", _gameManager.Health);
         }
     }
     void Update()

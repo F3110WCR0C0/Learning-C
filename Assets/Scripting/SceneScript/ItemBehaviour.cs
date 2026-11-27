@@ -25,7 +25,7 @@ public class ItemBehavior : MonoBehaviour
         if (randomiseStart) { 
                 timeOffset = Random.Range(90f, 10f);
     }
-        GameManager = GameObject.Find("Game_Manager").GetComponent<GameBehaviour>();
+        GameManager = GameObject.Find("gameManager").GetComponent<GameBehaviour>();
 
     }
     void OnCollisionEnter(Collision collision)

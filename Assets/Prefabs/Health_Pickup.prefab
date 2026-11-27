@@ -135,7 +135,7 @@ MonoBehaviour:
   randomiseStart: 1
   Collect: {fileID: 8300000, guid: 810fe1ade253e2548ba6329481e72cfa, type: 3}
   volume: 1
-  GameManager: {fileID: 0}
+  GameManager: {fileID: 788703653428690915, guid: 1e35200d2100826438fcffdca6050939, type: 3}
 --- !u!65 &2505071592325098708
 BoxCollider:
   m_ObjectHideFlags: 0

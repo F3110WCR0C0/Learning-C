@@ -135,4 +135,4 @@ MonoBehaviour:
   randomiseStart: 1
   Collect: {fileID: 8300000, guid: f30efead0d1f9bc4190eca5716fc0b49, type: 3}
   volume: 1
-  GameManager: {fileID: 0}
+  GameManager: {fileID: 788703653428690915, guid: 1e35200d2100826438fcffdca6050939, type: 3}

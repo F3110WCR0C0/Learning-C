@@ -40,7 +40,7 @@ public class PlayerBehavior : MonoBehaviour
         {
             AudioSource.PlayClipAtPoint(Reload, transform.position, volume);
             ammo = 30;
-            Debug.Log("Weapon Reloaded!");
+            //Debug.Log("Weapon Reloaded!");
         }
 
         transform.Translate(
@@ -74,7 +74,7 @@ public class PlayerBehavior : MonoBehaviour
                 {
                     _isShooting = false;
                 }
-                Debug.LogFormat("Ammo Count: {0}", ammo);
+                //Debug.LogFormat("Ammo Count: {0}", ammo);
 
                 Rigidbody BulletRB = newBullet.GetComponent<Rigidbody>();
 
