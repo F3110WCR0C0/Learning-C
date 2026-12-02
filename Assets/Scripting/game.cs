@@ -33,9 +33,11 @@ public class game : MonoBehaviour
         SurvivalTimeText.text = FormatTime(_survivalTime);
         PointsFinalText.text = "" + _points;
 
+        Time.timeScale = 0;
         EndScreen.SetActive(true);
         hud.SetActive(false);
 
+        
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
     }

@@ -6,6 +6,7 @@ public class enemy : MonoBehaviour
 {
     [SerializeField] AudioClip Hit;
     [SerializeField] float volume = 1f;
+    [SerializeField] private ParticleSystem myParticleSystem;
 
     private NavMeshAgent _agent;
     private game _gameManager;
@@ -105,6 +106,7 @@ public class enemy : MonoBehaviour
         {
             Camera.main.GetComponent<AudioSource>().PlayOneShot(Hit, volume);
             EnemyLives -= 1;
+            myParticleSystem.Play();
 
         }
         if (collision.gameObject.name == "player")

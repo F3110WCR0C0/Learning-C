@@ -2101,6 +2101,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBehavior
   Hit: {fileID: 8300000, guid: 992143c5944a4524ebe184aa13966783, type: 3}
   volume: 1
+  myParticleSystem: {fileID: 7575294994470416421, guid: 7709e951b191db64d93aa5c32d5f5255, type: 3}
   Player: {fileID: 5216362891736098498, guid: 95fc7d00fcdfb914e844fec1dbaea481, type: 3}
   PatrolRoute: {fileID: 2856201403812615957, guid: 283c5d82531170b4aae37a49b5046115, type: 3}
   EnemyPrefab: {fileID: 6655668633476091566}

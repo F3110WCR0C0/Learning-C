@@ -991,6 +991,14 @@ PrefabInstance:
       propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6943868145958744033, guid: b02f23ef6523d284299d3f6a3acd1e20, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6943868145958744033, guid: b02f23ef6523d284299d3f6a3acd1e20, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7753036696029845660, guid: b02f23ef6523d284299d3f6a3acd1e20, type: 3}
       propertyPath: m_NavMeshData
       value: 
@@ -1196,6 +1204,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 460843353594699835, guid: ccc0671b3a6c2154babffcd2df875cd1, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 992592970892575479, guid: ccc0671b3a6c2154babffcd2df875cd1, type: 3}
       propertyPath: m_NavMeshData
       value: 
