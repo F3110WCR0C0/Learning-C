@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.38268343, y: 0, z: 0, w: 0.92387956}
   m_LocalPosition: {x: 0, y: -0.05, z: -0.55}
-  m_LocalScale: {x: 10, y: 0.1, z: 1.35}
+  m_LocalScale: {x: 10, y: 0.1, z: 1.49553}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 8370682365668990130}
@@ -275,7 +275,7 @@ GameObject:
   - component: {fileID: 2560152555457403122}
   - component: {fileID: 9119307572207631677}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -404,7 +404,7 @@ GameObject:
   - component: {fileID: 7282711548910031331}
   - component: {fileID: 4814575594184357724}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -533,7 +533,7 @@ GameObject:
   - component: {fileID: 7029360778678697939}
   - component: {fileID: 2389100897679090974}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2909114046564012171}
   - component: {fileID: 3129433978022676427}
   m_Layer: 0
-  m_Name: Coin
+  m_Name: coin
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -30,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
   m_LocalPosition: {x: 0, y: 2, z: 0}
-  m_LocalScale: {x: 0.6, y: 0.1, z: 0.6}
+  m_LocalScale: {x: 0.25, y: 0.05, z: 0.25}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -128,11 +128,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemBehavior
   rotate: 1
-  degreesPerSecond: 90
+  randomiseStart: 1
   bob: 1
+  degreesPerSecond: 90
   bobHeight: 0.25
   bobSpeed: 1
-  randomiseStart: 1
-  Collect: {fileID: 8300000, guid: f30efead0d1f9bc4190eca5716fc0b49, type: 3}
   volume: 1
-  GameManager: {fileID: 788703653428690915, guid: 1e35200d2100826438fcffdca6050939, type: 3}
+  audio: {fileID: 8300000, guid: f30efead0d1f9bc4190eca5716fc0b49, type: 3}
+  GameManager: {fileID: 5682063409111831922, guid: b02f23ef6523d284299d3f6a3acd1e20, type: 3}
+  itemType: 0
+  HealthRestore: 10
+  RespawnTime: 15

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 9047937166647240356}
   - component: {fileID: 1744429914978313889}
   m_Layer: 0
-  m_Name: Cube
+  m_Name: cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 6950080627980046198}
   - component: {fileID: 1779344235169676039}
   m_Layer: 6
-  m_Name: Barrier
+  m_Name: barrier
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

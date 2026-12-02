@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 6301663754205166815}
   - component: {fileID: 5676819708185578235}
   m_Layer: 0
-  m_Name: Bullet
+  m_Name: bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -137,7 +137,7 @@ Rigidbody:
     m_Bits: 0
   m_ImplicitCom: 1
   m_ImplicitTensor: 1
-  m_UseGravity: 1
+  m_UseGravity: 0
   m_IsKinematic: 0
   m_Interpolate: 0
   m_Constraints: 0
@@ -169,7 +169,7 @@ GameObject:
   - component: {fileID: 8823419516089258550}
   - component: {fileID: 1810806206017912185}
   m_Layer: 0
-  m_Name: Bullet
+  m_Name: tip
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

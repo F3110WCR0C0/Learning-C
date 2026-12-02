@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5161794619477580787}
   m_Layer: 0
-  m_Name: WeaponHolder
+  m_Name: weaponHolder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -51,7 +51,7 @@ GameObject:
   - component: {fileID: 9206216390024326999}
   - component: {fileID: 8942316310961197739}
   m_Layer: 0
-  m_Name: Main Camera
+  m_Name: mainCamera
   m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -414,7 +414,7 @@ GameObject:
   - component: {fileID: 9139267875163224316}
   - component: {fileID: 62232635512238332}
   m_Layer: 0
-  m_Name: hand (1)
+  m_Name: hand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -640,7 +640,7 @@ GameObject:
   - component: {fileID: 7008531479048473460}
   - component: {fileID: 7279894765228124980}
   m_Layer: 0
-  m_Name: Player
+  m_Name: player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -809,10 +809,9 @@ MonoBehaviour:
   Bullet: {fileID: 5631993737395701871, guid: 4d08d3afe610e6a48ad1d5552066cc4c, type: 3}
   Muzzle: {fileID: 2304357578539828630}
   ammo: 30
-  BulletSpeed: 100
   MoveSpeed: 10
-  RotateSpeed: 75
   JumpVelocity: 5
+  BulletSpeed: 100
 --- !u!1 &7263257336839814233
 GameObject:
   m_ObjectHideFlags: 0
@@ -826,7 +825,7 @@ GameObject:
   - component: {fileID: 3932715382805937676}
   - component: {fileID: 7060762088171570343}
   m_Layer: 0
-  m_Name: lowerArm (1)
+  m_Name: lowerArm
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -937,7 +936,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5439314436996606159, guid: d9a0d8a0a43b00242a257343538c7545, type: 3}
       propertyPath: m_Name
-      value: Gun
+      value: gun
       objectReference: {fileID: 0}
     - target: {fileID: 8517585024960650790, guid: d9a0d8a0a43b00242a257343538c7545, type: 3}
       propertyPath: m_LocalPosition.x

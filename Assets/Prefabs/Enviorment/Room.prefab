@@ -238,7 +238,7 @@ GameObject:
   - component: {fileID: 6291905191574297443}
   - component: {fileID: 5433907962116849064}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -403,7 +403,7 @@ GameObject:
   - component: {fileID: 2560152555457403122}
   - component: {fileID: 9119307572207631677}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -532,7 +532,7 @@ GameObject:
   - component: {fileID: 7282711548910031331}
   - component: {fileID: 4814575594184357724}
   m_Layer: 6
-  m_Name: Wall
+  m_Name: wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
