@@ -28,7 +28,7 @@ public class game : MonoBehaviour
         }
     }
 
-    void GameOver()
+    public void GameOver()
     {
         SurvivalTimeText.text = FormatTime(_survivalTime);
         PointsFinalText.text = "" + _points;

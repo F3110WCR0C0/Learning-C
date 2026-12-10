@@ -1,4 +1,4 @@
-
+using UnityEngine.InputSystem;
 using UnityEngine;
 
 public class exit : MonoBehaviour
@@ -18,11 +18,13 @@ public class exit : MonoBehaviour
 
     void Update()
     {
-        if (playerNearby && GameManager.Items >= 500)
+        if (playerNearby && GameManager.Items >= 1)
         {
-            if (Input.GetKeyDown(KeyCode.F))
+            if (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame)
             {
-                game.GameOver();
+                Debug.Log("F pressed - exiting!");
+
+                GameManager.GameOver();
 
                 AudioSource.PlayClipAtPoint(
                     audio,
