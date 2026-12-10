@@ -101,7 +101,7 @@ public class enemy : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
-        if (collision.gameObject.name == "bullet(Clone)")
+        if (collision.gameObject.name == "Bullet(Clone)")
         {
             Camera.main.GetComponent<AudioSource>().PlayOneShot(Hit, volume);
             EnemyLives -= 1;

@@ -930,6 +930,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 992592970892575479, guid: ccc0671b3a6c2154babffcd2df875cd1, type: 3}
+      propertyPath: m_NavMeshData
+      value: 
+      objectReference: {fileID: 23800000, guid: ca90128dfbb3d434ca9d3c09d3cfa60b, type: 2}
     - target: {fileID: 4271257292499226151, guid: ccc0671b3a6c2154babffcd2df875cd1, type: 3}
       propertyPath: player
       value: 

@@ -18,7 +18,7 @@ public class exit : MonoBehaviour
 
     void Update()
     {
-        if (playerNearby && GameManager.Items >= 1)
+        if (playerNearby && GameManager.Items >= 500)
         {
             if (Keyboard.current != null && Keyboard.current.fKey.wasPressedThisFrame)
             {
